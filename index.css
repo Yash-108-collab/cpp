@@ -1,0 +1,96 @@
+@media (max-width: 767px) {
+  .navbar {
+    display: none;
+  }
+  .hamburger-menu {
+    display: block;
+  }
+}
+@media (max-width: 767px) {
+  .column {
+    width: 100%; /* Stack elements on smaller screens */
+  }
+}
+body, html {
+      height: 100%;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Poppins', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items" center;"
+      position: relative;
+      content:'';
+      background-image: url(img/photos/campus-1.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      position: absolute;
+      top:0;
+      Left:0;
+      bottom:0;
+      right:0;
+      opacity:0.95;
+    }
+img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    
+    }
+.logo-container {
+  display: flex;
+   margin-bottom: 20px;
+   justify-content: center;
+    align-items: center; 
+   } 
+  
+.logo { 
+  width: 120px;
+  height: 120px; 
+  border-radius: 50%; 
+  object-fit: cover; 
+  border: 2px solid #ddd; 
+  }
+form {
+      width: 380px;
+      height: 500px; 
+      padding: 20px;
+      background-color: white;
+      border: 2px solid #ccc;
+      border-radius: 8px;
+      box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+    }
+input[type="text"], input[type="password"], input[type="email"] {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      box-sizing: border-box;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+input[type="submit"] {
+      padding: 10px;
+      background: linear-gradient(90deg, #4CAF50, #45a049); 
+      color: white;
+      border: none;
+      cursor: pointer;
+      border-radius: 10px; 
+      font-weight: bold; 
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+      transition: background 0.3s, transform 0.2s;
+    }
+input[type="submit"]:hover {
+     background: linear-gradient(90deg, #45a049, #4CAF50); 
+     transform: translateY(-2px); 
+    }
+    /* Active effect */
+input[type="submit"]:active {
+      transform: translateY(1px); 
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); 
+    }

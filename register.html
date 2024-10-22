@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+	<title>User Log in | Waste Management</title>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+	<link href="register.css" rel="stylesheet">
+</head>
+<body>
+	<main class="d-flex w-100">
+		<div class="container d-flex flex-column">
+			<div class="row vh-100">
+				<div class="col-sm-10 col-md-8 col-lg-6 mx-auto d-table h-100">
+					<div class="d-table-cell align-middle">
+
+						<div class="text-center mt-4">
+							
+							
+						</div>
+
+						<div class="card">
+							<div class="card-body">
+								<div class="m-sm-4">
+									<div class="text-center">
+										
+									</div>
+									<form action="Register"> 
+									 <div align="center" class="upload-container">
+    <div class="image-preview" id="imagePreview">
+      <img src="" alt="Image Preview" class="image-preview__image" style="display: none;">
+      <span class="image-preview__default-text">Image Preview</span>
+    </div>
+    <br>
+    <label for="imageUpload" class="upload-button">
+      <span>Upload Image</span>
+      <input type="file" id="imageUpload" accept="image/*">
+    </label>
+  </div>
+										<div class="mb-3">
+											<label class="form-label">Student Name</label>
+											<input style="  border-color: black; padding: 10px 20px; font-size: 16px; border-radius: 10px; cursor: pointer;"class="form" type="text" name="susername" placeholder="Full Name" />
+										</div>
+										<div class="mb-3">
+											<label class="form-label">Email</label>
+											<input style="  border-color: black; padding: 10px 20px; font-size: 16px; border-radius: 10px; cursor: pointer;"class="form" type="Email" name="semail" placeholder="Enter your Email" />
+			
+										</div>
+										<div class="mb-3">
+											<label class="form-label">Password</label>
+											<input style="  border-color: black; padding: 10px 20px; font-size: 16px; border-radius: 10px; cursor: pointer;"class="form" type="password" name="spassword" placeholder="Enter your Password" />
+			
+										</div>
+										<div class="mb-3">
+											<label class="form-label">Confirm</label>
+											<input style="  border-color: black; padding: 10px 20px; font-size: 16px; border-radius: 10px; cursor: pointer;"class="form" type="password" name="spassword" placeholder="Confirm Password" />
+			
+										</div>
+										<div class="mb-3">
+											<label class="form-label">Student Id</label>
+											<input style="  border-color: black; padding: 10px 20px; font-size: 16px; border-radius: 10px; cursor: pointer;"class="form" type="text" name="sid" placeholder="Student Id" />
+			
+										</div>
+										<div>
+										<label for="role">Select Collage:</label>
+           									 <select id="role" name="role" required>
+               									 <option value="" disabled selected> Select your Collage </option>
+              								 	 <option value="admin">SIEM</option>
+												 <option value="user">SITRC</option>
+               									 <option value="guest">SOET</option>
+               									 <option value="guest">SIPS</option>
+               									 <option value="guest">SUP</option>
+               									 <option value="guest">SP</option>
+            								</select>
+     </div>
+										<div class="mb-4">
+										<label class="for-label">Address</label>
+											<input style="  border-color: black; padding: 10px 20px; font-size: 16px; border-radius: 10px; cursor: pointer;" type="text" name="address" class="form" id="name"
+                                                                            placeholder="Enter the Address" required>
+                                        </div>
+										<div>
+										</div>
+										<div class="text-center mt-3">
+										<div style="text-align:center;">
+											<button style="background-color: #400000; color: white; border: none; padding: 10px 20px; font-size: 21px; border-radius: 10px; cursor: pointer;" type="submit" class="btn" align="center">Submit</button>
+											</div>
+										</div>
+									</form>
+								</div>
+							</div>
+						</div>
+
+					</div>
+				</div>
+			</div>
+		</div>
+	</main>
+<script type="text/javascript">
+const imageUpload = document.getElementById("imageUpload");
+const imagePreview = document.getElementById("imagePreview");
+const imagePreviewImage = imagePreview.querySelector(".image-preview__image");
+const imagePreviewDefaultText = imagePreview.querySelector(".image-preview__default-text");
+
+imageUpload.addEventListener("change", function() {
+  const file = this.files[0];
+
+  if (file) {
+    const reader = new FileReader();
+
+    imagePreviewDefaultText.style.display = "none";
+    imagePreviewImage.style.display = "block";
+
+    reader.addEventListener("load", function() {
+      imagePreviewImage.setAttribute("src", this.result);
+    });
+
+    reader.readAsDataURL(file);
+  } else {
+    imagePreviewDefaultText.style.display = null;
+    imagePreviewImage.style.display = "none";
+    imagePreviewImage.setAttribute("src", "");
+  }
+});
+</script>
+</body>
+</html>
